@@ -9,11 +9,12 @@ To see it, open `index.html` in a browser. To try it on a phone on the same Wi-F
 
 `CNAME` points GitHub Pages at swypa.tinygainslabs.com. Pushing to `main` replaces the live site.
 
-## At launch
+## When the new version ships
 
-`index.html` says "Coming soon to the App Store". The QR code and download button are in a comment
-right below that line. Swap them in, replace `#app-store-link` with the App Store link, and replace
-`assets/qr-placeholder.svg`, which does not scan, with a real QR code.
+An older Swypa is already on the App Store (ID 6758121430), so `index.html` says "A new Swypa is
+coming soon". The QR code and download button are in a comment right below that line. Swap them in,
+and replace `assets/qr-placeholder.svg`, which does not scan, with a QR code for
+`https://apps.apple.com/app/id6758121430`.
 
 When the privacy policy or terms change, update the date at the top of the page.
 
