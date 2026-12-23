@@ -7,7 +7,7 @@ To see it, open `index.html` in a browser. To try it on a phone on the same Wi-F
 
 ## Where it goes
 
-`CNAME` points GitHub Pages at swypa.tinygainslabs.com. Pushing to `main` replaces the live site.
+`CNAME` points GitHub Pages at getswypa.app. Pushing to `main` replaces the live site.
 
 ## When the new version ships
 
@@ -20,7 +20,7 @@ When the privacy policy or terms change, update the date at the top of the page.
 
 Still to add: a link preview picture (`og:image`), which needs a full web address.
 In the app, `Swipa/App/AppLinks.swift` needs the same support email and the privacy page's address
-(`https://swypa.tinygainslabs.com/privacy`).
+(`https://getswypa.app/privacy`).
 
 ## Notes
 
